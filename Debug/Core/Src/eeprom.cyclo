@@ -1,0 +1,3 @@
+../Core/Src/eeprom.c:22:6:EEPROM_Process	4
+../Core/Src/eeprom.c:69:6:HAL_SPI_TxCpltCallback	5
+../Core/Src/eeprom.c:99:6:EEPROM_RequestWrite	1

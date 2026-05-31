@@ -1,0 +1,3 @@
+../Core/Src/pmic.c:15:6:PMIC_Process	16	static
+../Core/Src/pmic.c:36:6:HAL_I2C_MemRxCpltCallback	24	static
+../Core/Src/pmic.c:95:6:PMIC_SetVout	4	static
